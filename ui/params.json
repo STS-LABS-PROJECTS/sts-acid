@@ -1,0 +1,695 @@
+[
+ {
+  "name": "g_tune",
+  "min": -12,
+  "max": 12,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_cutoff",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_resonance",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_envmod",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_decay",
+  "min": 0,
+  "max": 100,
+  "init": 35,
+  "step": 0.01
+ },
+ {
+  "name": "g_accent",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_sub",
+  "min": 0,
+  "max": 100,
+  "init": 40,
+  "step": 0.01
+ },
+ {
+  "name": "g_drive",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_tone",
+  "min": 0,
+  "max": 100,
+  "init": 60,
+  "step": 0.01
+ },
+ {
+  "name": "g_volume",
+  "min": 0,
+  "max": 100,
+  "init": 58,
+  "step": 0.01
+ },
+ {
+  "name": "g_swing",
+  "min": 0,
+  "max": 100,
+  "init": 0,
+  "step": 0.01
+ },
+ {
+  "name": "g_gatelen",
+  "min": 5,
+  "max": 95,
+  "init": 55,
+  "step": 0.01
+ },
+ {
+  "name": "g_wave",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_extend",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_octave",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_seqon",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "g_sync",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "g_bpm",
+  "min": 40,
+  "max": 220,
+  "init": 126,
+  "step": 0.01
+ },
+ {
+  "name": "g_seqlen",
+  "min": 1,
+  "max": 16,
+  "init": 16,
+  "step": 1
+ },
+ {
+  "name": "s1_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s1_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s1_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s1_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s1_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s2_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s2_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s2_acc",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s2_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s2_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s3_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s3_oct",
+  "min": 0,
+  "max": 2,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "s3_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s3_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s3_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s4_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s4_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s4_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s4_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s4_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s5_note",
+  "min": 0,
+  "max": 12,
+  "init": 3,
+  "step": 1
+ },
+ {
+  "name": "s5_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s5_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s5_slide",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s5_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s6_note",
+  "min": 0,
+  "max": 12,
+  "init": 5,
+  "step": 1
+ },
+ {
+  "name": "s6_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s6_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s6_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s6_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s7_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s7_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s7_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s7_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s7_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s8_note",
+  "min": 0,
+  "max": 12,
+  "init": 10,
+  "step": 1
+ },
+ {
+  "name": "s8_oct",
+  "min": 0,
+  "max": 2,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s8_acc",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s8_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s8_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s9_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s9_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s9_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s9_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s9_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s10_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s10_oct",
+  "min": 0,
+  "max": 2,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "s10_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s10_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s10_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s11_note",
+  "min": 0,
+  "max": 12,
+  "init": 7,
+  "step": 1
+ },
+ {
+  "name": "s11_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s11_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s11_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s11_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s12_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s12_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s12_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s12_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s12_gate",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s13_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s13_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s13_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s13_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s13_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s14_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s14_oct",
+  "min": 0,
+  "max": 2,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "s14_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s14_slide",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s14_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s15_note",
+  "min": 0,
+  "max": 12,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s15_oct",
+  "min": 0,
+  "max": 2,
+  "init": 2,
+  "step": 1
+ },
+ {
+  "name": "s15_acc",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s15_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s15_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s16_note",
+  "min": 0,
+  "max": 12,
+  "init": 3,
+  "step": 1
+ },
+ {
+  "name": "s16_oct",
+  "min": 0,
+  "max": 2,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s16_acc",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ },
+ {
+  "name": "s16_slide",
+  "min": 0,
+  "max": 1,
+  "init": 0,
+  "step": 1
+ },
+ {
+  "name": "s16_gate",
+  "min": 0,
+  "max": 1,
+  "init": 1,
+  "step": 1
+ }
+]

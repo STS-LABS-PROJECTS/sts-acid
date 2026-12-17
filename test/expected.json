@@ -1,0 +1,72 @@
+{
+ "extreme.json": {
+  "samples": 96000,
+  "rms": 0.3089203851,
+  "peak": 0.4939568495
+ },
+ "free-seq.json": {
+  "samples": 96000,
+  "rms": 0.1288302136,
+  "peak": 0.6124602798
+ },
+ "host-seq.json": {
+  "samples": 96000,
+  "rms": 0.1791539909,
+  "peak": 0.5430775691
+ },
+ "loop.json": {
+  "samples": 192000,
+  "rms": 0.1876955474,
+  "peak": 0.5435733758
+ },
+ "midi-legato.json": {
+  "samples": 72000,
+  "rms": 0.1963278139,
+  "peak": 0.5630856153
+ },
+ "midi-play.json": {
+  "samples": 72000,
+  "rms": 0.1270987543,
+  "peak": 0.3672401977
+ },
+ "saw.json": {
+  "samples": 96000,
+  "rms": 0.1734584921,
+  "peak": 0.5469772547
+ },
+ "seq-to-midi.json": {
+  "samples": 120000,
+  "rms": 0.149042201,
+  "peak": 0.5480135094
+ },
+ "seq-transpose.json": {
+  "samples": 96000,
+  "rms": 0.1697545891,
+  "peak": 0.5158954262
+ },
+ "split.json": {
+  "samples": 96000,
+  "rms": 0.1734584921,
+  "peak": 0.5469772547
+ },
+ "square.json": {
+  "samples": 96000,
+  "rms": 0.2168596465,
+  "peak": 0.7115839005
+ },
+ "sr44.json": {
+  "samples": 66150,
+  "rms": 0.1694358461,
+  "peak": 0.5432061648
+ },
+ "sr96.json": {
+  "samples": 144000,
+  "rms": 0.1683635733,
+  "peak": 0.5240476452
+ },
+ "stop.json": {
+  "samples": 96000,
+  "rms": 0.1804113324,
+  "peak": 0.5464273953
+ }
+}
